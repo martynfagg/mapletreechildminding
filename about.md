@@ -14,7 +14,7 @@ I have worked in childcare since 2004, first in nurseries and then as an Ofsted 
 
 I have a home learning environment and I hope that your child learns not only from the activities I provide but also from playing independently. I follow the Early Years Foundation Stage and each individual child is celebrated and supported in their development.
 
-I live with my husband Martyn, our 2 children, Charlotte (aged 14) and Bertie (aged 11) and our Sprocker Spaniel Miles. Martyn and I both hold current DBS checks.
+I live with my husband Martyn, our 2 children, Charlotte (aged 16) and Bertie (aged 13) and our Sprocker Spaniel Miles. Martyn and I both hold current DBS checks.
 
 ## Qualifications and training
 
