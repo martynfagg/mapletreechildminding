@@ -1,0 +1,20 @@
+title: Maple Tree Childminding
+tagline: Home Grown Childcare in Hassocks
+description: >-
+  Qualified Ofsted registered childminder offering care in Hassocks. Open
+  7.30am till 5.30pm Tuesday to Thursday, term time only.
+url: "https://martynfagg.github.io"
+baseurl: "/mapletreechildminding"
+lang: en-GB
+email: sarah@mapletreechildminding.co.uk
+phone_display: "07734 655739"
+phone_tel: "+447734655739"
+social_image: /assets/images/social.jpg
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

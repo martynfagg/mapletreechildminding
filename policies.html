@@ -1,0 +1,40 @@
+---
+layout: default
+title: Policies
+description: Maple Tree Childminding policies and procedures, house rules and Local Offer.
+permalink: /policies/
+---
+<div class="page">
+  <h1>Policies</h1>
+  <p>As a registered childminder I have policies in place to ensure the safety and well-being of your child, yourself and my family. They are available to view at any time, and I will talk them through with you during your settling in sessions.</p>
+
+  <h2>Required policies and procedures</h2>
+  <p>As part of my Ofsted registration I must implement the following policies and procedures.</p>
+  <ul class="policy-list">
+    {% for p in site.data.policies.statutory %}
+    <li{% if p.url == "#" %} class="pending"{% endif %}><a href="{{ p.url }}" {% if p.url != "#" %}target="_blank" rel="noopener"{% endif %}>{{ p.title }}</a></li>
+    {% endfor %}
+  </ul>
+
+  <h2>Additional policies</h2>
+  <p>Alongside the required policies I also have the following policies to help ensure the safety and well-being of your child, yourself and my family.</p>
+  <ul class="policy-list">
+    {% for p in site.data.policies.additional %}
+    <li{% if p.url == "#" %} class="pending"{% endif %}><a href="{{ p.url }}" {% if p.url != "#" %}target="_blank" rel="noopener"{% endif %}>{{ p.title }}</a></li>
+    {% endfor %}
+  </ul>
+
+  <h2>House rules</h2>
+  <p>I have a few simple ‘House Rules’. They are designed to help us all work and play together happily and safely. Mostly they are to ensure the safety of all those in the home and to help the children learn to respect each other and others’ property. They are probably very similar to the ‘rules’ that you have in your own home.</p>
+  <ul>
+    <li><b>We all sit at the table (or in our highchair) to eat or drink.</b> This is to prevent spills and choking accidents. It also helps to create a social atmosphere in which children can learn good table manners.</li>
+    <li><b>We treat the furniture with respect.</b> This is to prevent children from falling off settees and hurting themselves and also to learn to respect others’ property and to use things for what they were designed.</li>
+    <li><b>We look after the toys and play with them correctly.</b> We learn not to throw toys as this could hurt someone and/or break the toy.</li>
+    <li><b>We remove our shoes before we enter the lounge.</b> We don’t want to tread mud (or worse) onto the carpets and flooring where the babies crawl and we sit to play.</li>
+    <li><b>We treat others how we would like to be treated.</b> We learn good manners, please and thank you, and are nice to each other. We do not allow any hurting of each other either by physical or verbal means.</li>
+    <li><b>We share our toys and activities and help to tidy away when finished with them.</b> We will not fall over toys and hurt ourselves if we keep the floor tidy.</li>
+  </ul>
+
+  <h2>Local Offer</h2>
+  <p>My answers to the questions parents ask about support for children with special educational needs or disabilities (SEND) are in the <a href="{{ '/local-offer/' | relative_url }}">Local Offer</a>.</p>
+</div>

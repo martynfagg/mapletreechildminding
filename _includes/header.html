@@ -1,0 +1,22 @@
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--panel-2)"/><use href="#leaf" x="22" y="22" width="56" height="56" style="color:var(--leaf)"/></svg>
+    <span class="brand-text"><b>Maple Tree Childminding</b><span>Home Grown Childcare in Hassocks</span></span>
+  </a>
+  <nav aria-label="Main">
+    {% assign nav = "/|Home,/about/|About Sarah,/a-day-with-us/|A Day with Us,/starting-with-us/|Starting with Us,/policies/|Policies,/testimonials/|Testimonials,/contact/|Contact" | split: "," %}
+    {% for item in nav %}
+      {% assign parts = item | split: "|" %}
+      {% assign here = false %}
+      {% if page.url == parts[0] %}{% assign here = true %}{% endif %}
+      {% if parts[0] == "/policies/" and page.url == "/local-offer/" %}{% assign here = true %}{% endif %}
+      <a href="{{ parts[0] | relative_url }}"{% if here %} aria-current="page"{% endif %}>{{ parts[1] }}</a>
+    {% endfor %}
+  </nav>
+</header>
+<div class="wave" aria-hidden="true">
+  <i style="left:4%;color:var(--leaf)"><svg viewBox="0 0 100 100"><use href="#leaf"/></svg></i>
+  <i style="left:34%;color:var(--leaf-2)"><svg viewBox="0 0 100 100"><use href="#leaf"/></svg></i>
+  <i style="left:63%;color:var(--pink)"><svg viewBox="0 0 100 100"><use href="#leaf"/></svg></i>
+  <i style="left:92%;color:var(--leaf)"><svg viewBox="0 0 100 100"><use href="#leaf"/></svg></i>
+</div>
