@@ -14,20 +14,20 @@ I have worked in childcare since 2004, first in nurseries and then as an Ofsted 
 
 I have a home learning environment and I hope that your child learns not only from the activities I provide but also from playing independently. I follow the Early Years Foundation Stage and each individual child is celebrated and supported in their development.
 
-I live with my husband Martyn, our 2 children, Charlotte (aged 16) and Bertie (aged 13) and our Sprocker Spaniel Miles. Martyn and I both hold current DBS checks.
+I live with my husband Martyn, our 2 children, Charlotte (aged 16) and Bertie (aged 13) and our Sprocker Spaniel Miles. Myself, Martyn and Charlotte all hold current DBS checks.
 
 ## Qualifications and training
 
 Since achieving my degree in 2004 I have continued my professional development in my chosen career in childcare. I am a member of my local training scheme and attend as many courses as possible (weekends and evenings only).
 
 - Ofsted registered since 27th March 2013
-- Paediatric First Aid completed September 2022
+- Paediatric First Aid completed February 2025
 - Early Years Professional Status (June 2009)
 - Early Years Care and Education, NVQ Level 3 (July 2007)
 - BA (hons) Language Studies and Linguistics with Psychology (July 2004)
 - Ofsted Big Conversation (May 2024)
 - Ofsted Best Start in Life Curriculum Roadshow (March 2024)
-- Safeguarding refresher (November 2022)
+- Safeguarding refresher (March 2026)
 
 <details markdown="1">
 <summary>See the full list of courses and training</summary>

@@ -19,6 +19,7 @@ I work in partnership with my parents to ensure that each individual child is ca
   <li><time>9.30am – 12noon</time><span>Either visit a local group, the library or stay at home to play and do an activity. Snack is offered around 10.30am depending on what we are doing.</span></li>
   <li><time>12noon – 1pm</time><span>Lunch</span></li>
   <li><time>1pm – 2.30pm</time><span>Nap or rest time for younger children. Activity and free play for older children.</span></li>
+  <li><time>3pm</time><span>School run</span></li>
   <li><time>3.30pm</time><span>Home for snack, free play or a visit to the park</span></li>
   <li><time>5pm</time><span>Dinner</span></li>
   <li><time>5.30pm</time><span>Close</span></li>
@@ -33,7 +34,7 @@ Activities are planned around the children and their interests. I also use obser
 
 I have a large range of toys suitable for a variety of ages, such as wooden blocks, duplo, happyland, dressing up, food and different games. The children can self select from low storage to encourage independence. We also enjoy playing with playdough, mark making with chalk, washable pens and paint, and creating cards and other art activities. These are linked in with children’s interests and current events such as birthdays, religious festivals and other world events.
 
-I am lucky to live close to a couple of parks and lots of outdoor spaces so we spend lots of time visiting those, as well as local play-groups and the library. I am also a member of the National Trust so we make regular visits to our local gardens at Nymans and Sheffield Park. During the summer we also visit Brighton and further into the Sussex countryside.
+I am lucky to live close to a couple of parks and lots of outdoor spaces so we spend lots of time visiting those, as well as local play-groups and the library. We also love getting the train to visit other local places.
 
 </div>
 <div markdown="1">
@@ -44,9 +45,9 @@ Breakfast, snacks, lunches and hot dinners are all included in my hourly rate.
 
 I offer healthy home cooked food. Children are encouraged to try different food and to get involved in helping to prepare meals.
 
-Breakfasts include a choice of cereal or toast. Fresh fruit is offered at snack time along with breadsticks or other child appropriate snacks. Lunch is normally a sandwich, wrap, crackers or bagels, with cheese on the side and plenty of fresh fruit and veg. Dinners include pasta with home-made tomato sauce, jacket potatoes, rice and chicken and sausages with new potatoes, all served with vegetables, and yoghurt, rice pudding or custard for pudding.
+Breakfasts include a choice of cereal or toast. Fresh fruit is offered at snack time along with breadsticks or other child appropriate snacks. Lunch is normally a sandwich, wrap, crackers or bagels, with cheese on the side and plenty of fresh fruit and veg. Dinners include pasta with home-made tomato sauce, jacket potatoes, chicken curry and bean stew, all served with vegetables, and yoghurt, rice pudding or custard for pudding.
 
-Sweets and chocolate are occasionally given for special occasions, such as birthdays. I do not allow nuts when I am working. Water is available at all times, with milk offered at afternoon snack.
+I do not allow nuts when I am working. Water is available at all times, with milk offered at afternoon snack.
 
 If your child has any food allergies or dietary needs please get in touch to discuss this.
 
@@ -55,7 +56,7 @@ If your child has any food allergies or dietary needs please get in touch to dis
 
 ### School pick-up
 
-I pick up from Hassocks Infant School and Windmills Junior School. Please get in touch if you require wrap around care.
+I pick up from Hassocks Infant School. Please get in touch if you require wrap around care.
 
 </div>
 </div>

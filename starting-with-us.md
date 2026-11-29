@@ -35,15 +35,6 @@ I am registered to care for children between the ages of birth and 5 on the Earl
 
 You can find information about my registration in my [Ofsted inspection report](https://reports.ofsted.gov.uk/provider/16/EY476204), and more about the requirements in the [Ofsted factsheet for childminders](https://www.ofsted.gov.uk/resources/factsheet-childcare-requirements-for-childcare-register-childminders-and-home-childcarers). You can also ask to see my printed copies.
 
-To register with Ofsted all childminders must meet certain criteria. This includes:
-
-1. A minimum Level 2 qualification for the voluntary register. I hold Early Years Professional Status (Level 6).
-2. An enhanced DBS check. This is a safeguarding requirement and ensures all adults living or working on the premises are suitable to be with children. Both myself and my husband hold enhanced DBS certificates.
-3. Paediatric First Aid. I hold this qualification which is renewed every three years in line with current legislation.
-4. Safeguarding training. I renew my safeguarding training every three years in accordance with Ofsted requirements.
-
-There are some other differences between the two registers which I will be happy to explain if you would like further information.
-
 ## If I am unable to work
 
 As part of my registration on the Childcare Register, I have to inform you about what you can do if I am unable to work. I have 2 backup childminders who might be able to help, depending on vacancies, and I can pass on their contact details if needed. You might also find the [West Sussex Family Information Service](https://www.westsussex.gov.uk/education-children-and-families/childcare-and-early-education/help-and-advice-with-childcare-and-early-education/) and [Childcare.co.uk](https://www.childcare.co.uk) useful.
@@ -52,8 +43,7 @@ I will do everything I can (if the situation allows) to help you find alternativ
 
 ## The activities I offer
 
-Activities are linked into children’s interests, and I will inform you via daily feedback about what we have done. Examples might be making cakes, making pizza, painting, small world play, crafts, nature walks, music, story-time, messy play, loom bands. All children also have free access to age appropriate toys, books and quiet time. Activities provided can be either adult led or child initiated, and will be indoors or outdoors.
+Activities are linked into children’s interests, and I will inform you via daily feedback about what we have done. Examples might be making cakes, painting, small world play, crafts, nature walks, music, story-time or messy play. All children also have free access to age appropriate toys, books and quiet time. Activities provided can be either adult led or child initiated, and will be indoors or outdoors.
 
-There aren’t any learning and development requirements in the Childcare Register, but I will need to talk to you and your child’s teacher at school (if your child is aged 5 and still in the EYFS) about how I can complement their learning while they are with me.
 
 </div>
