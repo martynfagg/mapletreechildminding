@@ -2,7 +2,7 @@
 
 Source for the Maple Tree Childminding website, built with [Jekyll](https://jekyllrb.com/) and hosted free on GitHub Pages. GitHub builds the site on every push to `main`, so day-to-day changes are just edits to Markdown or HTML files.
 
-Live site: https://martynfagg.github.io/mapletreechildminding/
+Live site: https://mapletreechildminding.co.uk/
 
 ## Where things are
 
@@ -21,9 +21,9 @@ Live site: https://martynfagg.github.io/mapletreechildminding/
 - **Add or replace a policy link**: edit `_data/policies.yml`. Links set to `#` show as "link coming soon".
 - **Enquiries**: the site uses a plain `mailto:` link. There is no form or backend.
 
-## Custom domain (not set up yet)
+## Custom domain
 
-When Sarah has signed off, move to `mapletreechildminding.co.uk`:
+The site is served on `mapletreechildminding.co.uk`. These are the steps that were used to set it up:
 
 1. Add a `CNAME` file containing `mapletreechildminding.co.uk`.
 2. In `_config.yml` set `url: "https://mapletreechildminding.co.uk"` and `baseurl: ""`, and update `robots.txt`.
